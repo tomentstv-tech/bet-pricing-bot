@@ -1,0 +1,5 @@
+selenium
+webdriver-manager
+slack-sdk
+pillow
+opencv-python
